@@ -15,5 +15,5 @@
 ## Desktop apps
 
 ## Open data
-- [singapore-primary-math-syllabus](https://github.com/davidzbot/singapore-primary-math-syllabus) - Machine-readable dataset of the MOE 2021 Primary Mathematics Syllabus (P1-P6), CC BY-NC 4.0 by [davidzbot](https://github.com/davidzbot)
+- [singapore-primary-math-syllabus](https://github.com/davidzbot/singapore-primary-math-syllabus) - Machine-readable dataset of the MOE 2021 Primary Mathematics Syllabus (P1-P6), CC BY-NC 4.0 by [davidzbot](https://github.com/davidzbot) - documentation and downloads: https://pslehero.org/singapore-math-syllabus.html#dataset
 - [psle-hero-study-frameworks-dataset](https://github.com/davidzbot/psle-hero-study-frameworks-dataset) - Machine-readable catalogue of 10 PSLE study frameworks (Maths, Science, English, Chinese), CSV/JSON, CC BY-NC 4.0, DOI 10.5281/zenodo.24640246 by [davidzbot](https://github.com/davidzbot) - documentation: https://pslehero.org/psle-study-frameworks-dataset.html
